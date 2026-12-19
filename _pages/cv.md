@@ -1,13 +1,8 @@
 ---
-layout: cv
+layout: page
 permalink: /cv/
-title: cv
+title: Curriculum Vitae
 lang: en
-lang_ref: cv
 nav: false
-nav_order: 5
-cv_pdf: # you can also use external links here
-description:
-toc:
-  sidebar:
+redirect: true
 ---

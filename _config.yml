@@ -2,14 +2,14 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Ye Lab # the website title (if blank, full name will be used instead)
+title: Zhiwen Ye # the website title (if blank, full name will be used instead)
 first_name: Zhiwen
-middle_name: 
+middle_name:
 last_name: Ye, Ph.D.
 contact_note: >
   Contact email: yezhiwen@smart.org.cn
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Ye Lab at the Institute of Neuromodulation and Cognition (INC), SMART. Understanding how the brain works through large-scale recording, computational analysis, and causal perturbation.
+  Personal website of Zhiwen Ye, research scientist and principal investigator at the Shenzhen Medical Academy of Research and Translation (SMART).
 footer_text: >
 
 keywords: neuroscience, brain, neural dynamics, systems neuroscience, rotating waves, electrophysiology, calcium imaging, optogenetics, sensorimotor, neuromodulation
@@ -46,7 +46,7 @@ rss_icon: false
 # Layout
 # -----------------------------------------------------------------------------
 
-navbar_fixed: true
+navbar_fixed: false
 footer_fixed: true
 search_enabled: false
 socials_in_search: true

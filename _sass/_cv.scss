@@ -26,6 +26,11 @@
   }
 }
 
+.cv-basics-summary {
+  padding-top: 0.75rem !important;
+  line-height: 1.6;
+}
+
 .cv-basics-photo {
   flex: 0 0 150px;
   margin-top: 0.25rem;
@@ -36,8 +41,14 @@
 }
 
 @media (max-width: 576px) {
+  .cv-basics-row {
+    flex-direction: column;
+  }
+
   .cv-basics-photo {
-    flex-basis: 110px;
+    order: -1;
+    flex-basis: auto;
+    width: 110px;
   }
 }
 
